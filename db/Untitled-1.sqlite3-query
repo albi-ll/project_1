@@ -1,0 +1,4 @@
+-- database: ./todo.db
+
+SELECT * FROM tasks;
+
